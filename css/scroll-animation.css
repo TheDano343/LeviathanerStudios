@@ -1,12 +1,15 @@
-.elemento{
+.elemento,
+.cuadros {
     padding: 1.5em;
     border-radius: .5em;
-    background-color: var(--bg-light);
+    background-color: var(--bg-light, transparent);
     opacity: 0;
-    transition: 600ms ease;
     scale: 0;
+    transition: opacity 600ms ease, scale 600ms ease;
 }
 
-.elemento.visualizar{
+.elemento.visualizar,
+.cuadros.visualizar {
+    opacity: 1;
     scale: 1;
 }

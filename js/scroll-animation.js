@@ -7,6 +7,7 @@ const observador = new IntersectionObserver((entradas) => {
             entrada.target.classList.remove("visualizar")
         }
     })
+        threshold: 0.1
 }, {});
 
 const divElementos = document.querySelectorAll(".cuadros")
